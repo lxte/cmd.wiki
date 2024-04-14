@@ -31,7 +31,7 @@ You can also add multiple aliases, here's an example;
 ```lua
 Command.Add({
 	Aliases = { "command1", "command2" },
-	Description = "prints what you input into the console",
+	Description = "lets you run this function in different aliases",
 	Arguments = {},
 	Plugin = true,
 	Task = function()		
