@@ -15,7 +15,7 @@ It's very easy to make a plugin here is an example;
 ```lua
 Command.Add({
 	Aliases = { "print" },
-	Description = "prints what you input into the console",
+	Description = "prints what you input, into the console",
 	Arguments = {
             { Name = "Input", Type = "String" }, -- types; String, Number, Bool, Player
         },
