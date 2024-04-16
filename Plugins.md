@@ -21,7 +21,7 @@ Command.Add({
         },
 	Plugin = true,
 	Task = function(Input)		
-	     print(Thing)
+	     print(Input)
 	end,
 })
 
