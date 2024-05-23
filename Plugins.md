@@ -1,11 +1,11 @@
-This page will show you how to create plugins on Cmd. Plugins are used as a way to add custom commands to Cmd for you to use!
+This page will show you how to create plugins on Commando. Plugins are used as a way to add custom commands to Commando for you to use!
 
 ## Before we start
 It is recommended for you to have at least a little bit of knowledge when it comes to `LuaU scripting`, or else this tutorial might be confusing.
 
 ## Finding the plugins folder
-To access Cmd's plugin folder (which will be where you put the lua files to make plugins work), you can find them in `workspace/Cmd/Plugins`
-[workspace is refered to the exploit's workspace folder, it basically is the folder where scripts like Cmd store file data]
+To access Commando's plugin folder (which will be where you put the lua files to make plugins work), you can find them in `workspace/Cmd/Plugins`
+[workspace is refered to the exploit's workspace folder, it basically is the folder where scripts like Commando store file data]
 
 ## Scripting
 Now that you have found the folder where the Plugins will be put in, now we will begin the scripting phase!
