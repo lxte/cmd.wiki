@@ -1,4 +1,4 @@
-Themes are a way to customize Commando's color scheme, this page will show you how to do that!
+Themes are a way to customize Cmd's color scheme, this page will show you how to do that!
 
 ## Built in themes
 
